@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100">
+  <defs>
+    <linearGradient id="snakeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#050a0f"/>
+      <stop offset="100%" style="stop-color:#080d16"/>
+    </linearGradient>
+    <linearGradient id="snakeBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00f5ff"/>
+      <stop offset="50%" style="stop-color:#a855f7"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="100" fill="url(#snakeBg)"/>
+  <text x="450" y="45" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#64748b" letter-spacing="3">CONTRIBUTION ACTIVITY</text>
+  <!-- Contribution snake path illustration -->
+  <path d="M50,70 Q100,30 150,70 Q200,110 250,70 Q300,30 350,70 Q400,110 450,70 Q500,30 550,70 Q600,110 650,70 Q700,30 750,70 Q800,110 850,70" 
+        fill="none" stroke="url(#snakeBodyGrad)" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <!-- Snake head -->
+  <circle cx="850" cy="70" r="6" fill="#10b981" opacity="0.9"/>
+  <circle cx="853" cy="67" r="1.5" fill="#ffffff" opacity="0.8"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <defs>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#100d1e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#06061a;stop-opacity:1"/>
+    </linearGradient>
+    <radialGradient id="cardGlow2" cx="80%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="cardBorder2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:0.7"/>
+      <stop offset="100%" style="stop-color:#00f5ff;stop-opacity:0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="120" fill="url(#cardBg2)" rx="10"/>
+  <rect width="420" height="120" fill="url(#cardGlow2)" rx="10"/>
+  <rect x="1" y="1" width="418" height="118" fill="none" stroke="url(#cardBorder2)" stroke-width="1.2" rx="9"/>
+  
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="4" height="120" fill="#a855f7" rx="2" opacity="0.8"/>
+  
+  <!-- Icon -->
+  <text x="22" y="38" font-size="22">📊</text>
+  
+  <!-- Title -->
+  <text x="52" y="34" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a855f7" letter-spacing="0.5">Financial Document Analyzer</text>
+  <text x="52" y="50" font-family="Georgia, serif" font-size="10" fill="#94a3b8" font-style="italic">Multi-Agent AI System · 4-Agent Sequential Pipeline</text>
+  
+  <!-- Tags -->
+  <rect x="22" y="60" width="52" height="15" rx="3" fill="#100820" stroke="#a855f7" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="48" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#a855f7">CrewAI</text>
+  
+  <rect x="79" y="60" width="52" height="15" rx="3" fill="#100820" stroke="#a855f7" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="105" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#a855f7">FastAPI</text>
+
+  <rect x="136" y="60" width="52" height="15" rx="3" fill="#100820" stroke="#00f5ff" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="162" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#00f5ff">Mistral</text>
+  
+  <rect x="193" y="60" width="52" height="15" rx="3" fill="#100820" stroke="#10b981" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="219" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#10b981">Redis</text>
+
+  <rect x="250" y="60" width="52" height="15" rx="3" fill="#100820" stroke="#10b981" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="276" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#10b981">Celery</text>
+
+  <!-- Description -->
+  <text x="22" y="96" font-family="'Courier New', monospace" font-size="9" fill="#64748b">Verifier → Financial Analyst → Risk Analyst → Strategist</text>
+  <text x="22" y="109" font-family="'Courier New', monospace" font-size="9" fill="#64748b">Async LLM workloads · Document-grounded determinism</text>
+</svg>

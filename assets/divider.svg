@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 60" width="900" height="60">
+  <defs>
+    <linearGradient id="divBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#050a0f;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0a0f1e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#050a0f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lineGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#050a0f;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#00f5ff;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#00f5ff;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#050a0f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="60" fill="url(#divBg)"/>
+  
+  <!-- Main center line -->
+  <line x1="0" y1="30" x2="900" y2="30" stroke="url(#lineGrad1)" stroke-width="1"/>
+  
+  <!-- Center diamond -->
+  <polygon points="450,20 462,30 450,40 438,30" fill="#050a0f" stroke="#a855f7" stroke-width="1.5"/>
+  <polygon points="450,24 458,30 450,36 442,30" fill="#a855f7" opacity="0.4"/>
+  
+  <!-- Left decoration -->
+  <g fill="none">
+    <circle cx="330" cy="30" r="5" stroke="#00f5ff" stroke-width="1" opacity="0.6"/>
+    <circle cx="330" cy="30" r="2" fill="#00f5ff" opacity="0.4"/>
+    <line x1="336" y1="30" x2="436" y2="30" stroke="#00f5ff" stroke-width="0.5" opacity="0.3"/>
+  </g>
+  
+  <!-- Right decoration -->
+  <g fill="none">
+    <circle cx="570" cy="30" r="5" stroke="#00f5ff" stroke-width="1" opacity="0.6"/>
+    <circle cx="570" cy="30" r="2" fill="#00f5ff" opacity="0.4"/>
+    <line x1="464" y1="30" x2="564" y2="30" stroke="#00f5ff" stroke-width="0.5" opacity="0.3"/>
+  </g>
+
+  <!-- Small ticks along the line -->
+  <g stroke="#00f5ff" stroke-width="0.8" opacity="0.25">
+    <line x1="150" y1="25" x2="150" y2="35"/>
+    <line x1="200" y1="27" x2="200" y2="33"/>
+    <line x1="250" y1="25" x2="250" y2="35"/>
+    <line x1="650" y1="25" x2="650" y2="35"/>
+    <line x1="700" y1="27" x2="700" y2="33"/>
+    <line x1="750" y1="25" x2="750" y2="35"/>
+  </g>
+</svg>

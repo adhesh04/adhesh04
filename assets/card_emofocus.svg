@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <defs>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1627;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#06111f;stop-opacity:1"/>
+    </linearGradient>
+    <radialGradient id="cardGlow1" cx="20%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#00f5ff;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#00f5ff;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="cardBorder1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00f5ff;stop-opacity:0.7"/>
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="120" fill="url(#cardBg1)" rx="10"/>
+  <rect width="420" height="120" fill="url(#cardGlow1)" rx="10"/>
+  <rect x="1" y="1" width="418" height="118" fill="none" stroke="url(#cardBorder1)" stroke-width="1.2" rx="9"/>
+  
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="4" height="120" fill="#00f5ff" rx="2" opacity="0.8"/>
+  
+  <!-- Icon area -->
+  <text x="22" y="38" font-size="22">🧠</text>
+  
+  <!-- Title -->
+  <text x="52" y="34" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#00f5ff" letter-spacing="0.5">EmoFocus AI</text>
+  <text x="52" y="50" font-family="Georgia, serif" font-size="10" fill="#94a3b8" font-style="italic">Real-Time Multimodal Attention Platform</text>
+  
+  <!-- Tags -->
+  <rect x="22" y="60" width="58" height="15" rx="3" fill="#0a1a2a" stroke="#00f5ff" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="51" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#00f5ff">PyTorch</text>
+  
+  <rect x="85" y="60" width="52" height="15" rx="3" fill="#0a1a2a" stroke="#00f5ff" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="111" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#00f5ff">FastAPI</text>
+  
+  <rect x="142" y="60" width="58" height="15" rx="3" fill="#0a1a2a" stroke="#a855f7" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="171" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#a855f7">RL/REINFORCE</text>
+  
+  <rect x="205" y="60" width="58" height="15" rx="3" fill="#0a1a2a" stroke="#10b981" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="234" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#10b981">Azure Deploy</text>
+  
+  <rect x="268" y="60" width="50" height="15" rx="3" fill="#0a1a2a" stroke="#a855f7" stroke-width="0.6" stroke-opacity="0.5"/>
+  <text x="293" y="71" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#a855f7">RAG</text>
+
+  <!-- Description -->
+  <text x="22" y="96" font-family="'Courier New', monospace" font-size="9" fill="#64748b">Contextual bandit + user embeddings · MediaPipe/DeepFace CV ·</text>
+  <text x="22" y="109" font-family="'Courier New', monospace" font-size="9" fill="#64748b">Focus Advisor RAG microservice · IEEE 2026 Published</text>
+  
+  <!-- IEEE badge -->
+  <rect x="330" y="90" width="76" height="20" rx="4" fill="#0d2a1a" stroke="#10b981" stroke-width="0.8" stroke-opacity="0.7"/>
+  <text x="368" y="104" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#10b981">📄 IEEE 2026</text>
+</svg>
