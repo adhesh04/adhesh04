@@ -332,24 +332,12 @@ A **user-embedded deep policy learning framework** for RL-based personalized cog
 ## `> github --stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adhesh04&show_icons=true&theme=tokyonight&bg_color=050a0f&title_color=00f5ff&icon_color=a855f7&text_color=94a3b8&border_color=1e293b&border_radius=10&hide_border=false&rank_icon=github" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adhesh04&layout=compact&theme=tokyonight&bg_color=050a0f&title_color=00f5ff&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Top Languages" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=adhesh04&show_icons=true&theme=tokyonight&bg_color=04080f&title_color=f59e0b&icon_color=f59e0b&text_color=94a3b8&border_color=1e293b&border_radius=10&hide_border=false&rank_icon=github" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adhesh04&layout=compact&theme=tokyonight&bg_color=04080f&title_color=f59e0b&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Top Languages" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=adhesh04&theme=tokyonight-duo&background=050a0f&ring=a855f7&fire=00f5ff&currStreakLabel=00f5ff&sideLabels=94a3b8&dates=64748b&border=1e293b&border_radius=10" alt="GitHub Streak" width="60%"/>
-</p>
-
-<p align="center">
-  <img src="./assets/snake_header.svg" width="100%"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adhesh04/adhesh04/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adhesh04/adhesh04/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/adhesh04/adhesh04/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-  </picture>
+  <img src="https://streak-stats.demolab.com/?user=adhesh04&theme=tokyonight-duo&background=04080f&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b&border=1e293b&border_radius=10" alt="GitHub Streak" width="60%"/>
 </p>
 
 <p align="center">
@@ -445,7 +433,7 @@ Rajalakshmi Engineering College, Chennai &nbsp;|&nbsp; `Jan 2022 – May 2026`
 </p>
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="footer" width="100%"/>
+  <img src="./assets/divider.svg" width="100%"/>
 </p>
 
 <p align="center">
