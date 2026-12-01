@@ -74,7 +74,7 @@ class AdheshMurali:
 <td align="center" width="25%">
 
 **400+ AI Use Cases**
-<br>Seeded & deployed to prod
+<br>Seeded and deployed to prod
 <br><sub>8 industries · MongoDB</sub>
 
 </td>
