@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="FINANCIAL INTELLIGENCE">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F7FB"/><stop offset=".54" stop-color="#EAF1F8"/><stop offset="1" stop-color="#F4F7FB"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1768C1"/><stop offset=".5" stop-color="#6841AC"/><stop offset="1" stop-color="#007F84"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#6841AC" stop-opacity=".17"/><stop offset="1" stop-color="#6841AC" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M 33 0 L0 0 0 33" fill="none" stroke="#B8CBDF" stroke-width=".5" opacity=".50"/></pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6841AC" opacity=".16"/></pattern>
+    </defs>
+<rect x="0" y="0" width="1200" height="310" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="308" rx="18" fill="none" stroke="#B8CBDF" stroke-width="1.2"/>
+<rect x="2" y="2" width="1196" height="306" rx="17" fill="url(#grid)"/>
+<rect x="22" y="20" width="3" height="18" rx="1" fill="#6841AC"/>
+<path d="M44 30 L1164 30" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<path d="M40 279 L1160 279" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<rect x="22" y="47" width="550" height="236" rx="10" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="23" y="48" width="5" height="234" rx="2" fill="#6841AC"/>
+<text x="48" y="78" font-size="14" font-weight="700" fill="#6841AC" letter-spacing="1.7" font-family="mono">SYSTEM / 02    •    AGENTIC WORKFLOWS</text>
+<text x="49" y="146" font-size="52" font-weight="760" fill="#132135" letter-spacing="-1.3">FINANCIAL</text>
+<text x="49" y="197" font-size="46" font-weight="730" fill="#132135" letter-spacing="-1.5">INTELLIGENCE</text>
+<text x="49" y="232" font-size="16" font-weight="450" fill="#465A73">Document-grounded multi-agent analysis</text>
+<text x="49" y="264" font-size="14" font-weight="600" fill="#6841AC" letter-spacing="0.3" font-family="mono">CREWAI  /  MISTRAL  /  REDIS  /  CELERY</text>
+<path d="M589 47 L589 283" stroke="#B8CBDF" stroke-width="1.2" opacity="1" fill="none"/>
+<text x="616" y="70" font-size="14" font-weight="600" fill="#465A73" letter-spacing="0.8" font-family="mono">FOUR AGENTS  /  ASYNC QUEUE  /  AUDIT TRAIL</text>
+<rect x="614" y="92" width="545" height="174" rx="11" fill="#EAF1F8" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="628" y="129" width="117" height="88" rx="8" fill="#E1EAF6" stroke="#1768C1" stroke-width="1.2"/>
+<text x="640" y="159" font-size="21" font-weight="700" fill="#1768C1" font-family="mono">01</text>
+<text x="640" y="187" font-size="14" font-weight="650" fill="#132135" font-family="mono">VERIFY</text>
+<text x="686" y="243" font-size="11" font-weight="700" fill="#657894" letter-spacing="1" text-anchor="middle" font-family="mono">INPUT</text>
+<path d="M747 173 L756 173" fill="none" stroke="#132135" stroke-width="1.8" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="758" y="129" width="117" height="88" rx="8" fill="#E1EAF6" stroke="#6841AC" stroke-width="1.2"/>
+<text x="770" y="159" font-size="21" font-weight="700" fill="#6841AC" font-family="mono">02</text>
+<text x="770" y="187" font-size="14" font-weight="650" fill="#132135" font-family="mono">ANALYZE</text>
+<text x="816" y="243" font-size="11" font-weight="700" fill="#657894" letter-spacing="1" text-anchor="middle" font-family="mono">ANALYSIS</text>
+<path d="M877 173 L886 173" fill="none" stroke="#132135" stroke-width="1.8" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="888" y="129" width="117" height="88" rx="8" fill="#E1EAF6" stroke="#9A5815" stroke-width="1.2"/>
+<text x="900" y="159" font-size="21" font-weight="700" fill="#9A5815" font-family="mono">03</text>
+<text x="900" y="187" font-size="14" font-weight="650" fill="#132135" font-family="mono">RISK</text>
+<text x="946" y="243" font-size="11" font-weight="700" fill="#657894" letter-spacing="1" text-anchor="middle" font-family="mono">CONTROL</text>
+<path d="M1007 173 L1016 173" fill="none" stroke="#132135" stroke-width="1.8" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1018" y="129" width="117" height="88" rx="8" fill="#E1EAF6" stroke="#007F84" stroke-width="1.2"/>
+<text x="1030" y="159" font-size="21" font-weight="700" fill="#007F84" font-family="mono">04</text>
+<text x="1030" y="187" font-size="14" font-weight="650" fill="#132135" font-family="mono">STRATEGY</text>
+<text x="1076" y="243" font-size="11" font-weight="700" fill="#657894" letter-spacing="1" text-anchor="middle" font-family="mono">OUTPUT</text>
+<rect x="633" y="102" width="94" height="4" rx="2" fill="#1768C1"/>
+<text x="1104" y="113" font-size="11" font-weight="500" fill="#465A73" letter-spacing="1.2" text-anchor="end" font-family="mono">INFERENCE</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Signal to system — an engineering identity for Adhesh Murali">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090F1B"/><stop offset=".54" stop-color="#101B2D"/><stop offset="1" stop-color="#090F1B"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#77B6FF"/><stop offset=".5" stop-color="#B7A0FF"/><stop offset="1" stop-color="#64E6D3"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#64E6D3" stop-opacity=".17"/><stop offset="1" stop-color="#64E6D3" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M 33 0 L0 0 0 33" fill="none" stroke="#293C55" stroke-width=".5" opacity=".50"/></pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#64E6D3" opacity=".16"/></pattern>
+    </defs>
+<rect x="0" y="0" width="1200" height="380" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="378" rx="18" fill="none" stroke="#293C55" stroke-width="1.2"/>
+<rect x="2" y="2" width="1196" height="376" rx="17" fill="url(#grid)"/>
+<rect x="22" y="20" width="3" height="18" rx="1" fill="#64E6D3"/>
+<path d="M44 30 L1164 30" stroke="#293C55" stroke-width="1" opacity="0.75" fill="none"/>
+<path d="M40 349 L1160 349" stroke="#293C55" stroke-width="1" opacity="0.75" fill="none"/>
+<rect x="600" y="32" width="1" height="315" rx="0" fill="#293C55"/>
+<rect x="620" y="44" width="566" height="280" rx="10" fill="url(#dots)"/>
+<circle cx="938" cy="186" r="230" fill="url(#halo)" opacity="1"/>
+<text x="58" y="75" font-size="16" font-weight="700" fill="#64E6D3" letter-spacing="2.3" font-family="mono">ADHESH / 04      •      FIELD NOTES IN ENGINEERING</text>
+<text x="58" y="152" font-size="58" font-weight="750" fill="#F5F8FC" letter-spacing="-1.5">FROM SIGNAL</text>
+<text x="58" y="217" font-size="67" font-weight="760" fill="#F5F8FC" letter-spacing="-2">TO SYSTEM.</text>
+<text x="58" y="258" font-size="16" font-weight="550" fill="#9FAEC0" letter-spacing="1.3" font-family="mono">AI  /  SOFTWARE  /  RESEARCH  /  SHIPPED PRODUCTS</text>
+<path d="M58 283 L520 283" stroke="#293C55" stroke-width="1.4" opacity="1" fill="none"/>
+<text x="58" y="315" font-size="18" font-weight="400" fill="#9FAEC0">Curiosity is the input. Engineering is the output.</text>
+<text x="58" y="347" font-size="14" font-weight="600" fill="#6F819C" letter-spacing="2" font-family="mono">SELECTED SYSTEMS   /   2025—26</text>
+<circle cx="864" cy="194" r="138" fill="none" stroke="#293C55" stroke-width="1.1" opacity="0.7"/>
+<circle cx="864" cy="194" r="92" fill="none" stroke="#293C55" stroke-width="1.1" opacity="0.7"/>
+<circle cx="864" cy="194" r="62" fill="none" stroke="#77B6FF" stroke-width="1.5" opacity="0.3"/>
+<path d="M864 194 Q 804 124 745 124" fill="none" stroke="#293C55" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M864 194 Q 922 124 979 124" fill="none" stroke="#293C55" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M864 194 Q 804 194 745 262" fill="none" stroke="#293C55" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M864 194 Q 922 194 979 262" fill="none" stroke="#293C55" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="745" cy="124" r="34" fill="#101B2D" stroke="#77B6FF" stroke-width="1.9" opacity="1"/>
+<circle cx="745" cy="124" r="24" fill="none" stroke="#77B6FF" stroke-width="1" opacity="0.35"/>
+<text x="745" y="130" font-size="21" font-weight="700" fill="#F5F8FC" text-anchor="middle" font-family="mono">01</text>
+<text x="745" y="182" font-size="13" font-weight="600" fill="#9FAEC0" letter-spacing="1.2" text-anchor="middle" font-family="mono">PERCEIVE</text>
+<circle cx="979" cy="124" r="34" fill="#101B2D" stroke="#B7A0FF" stroke-width="1.9" opacity="1"/>
+<circle cx="979" cy="124" r="24" fill="none" stroke="#B7A0FF" stroke-width="1" opacity="0.35"/>
+<text x="979" y="130" font-size="21" font-weight="700" fill="#F5F8FC" text-anchor="middle" font-family="mono">02</text>
+<text x="979" y="182" font-size="13" font-weight="600" fill="#9FAEC0" letter-spacing="1.2" text-anchor="middle" font-family="mono">REASON</text>
+<circle cx="745" cy="262" r="34" fill="#101B2D" stroke="#F2BD78" stroke-width="1.9" opacity="1"/>
+<circle cx="745" cy="262" r="24" fill="none" stroke="#F2BD78" stroke-width="1" opacity="0.35"/>
+<text x="745" y="268" font-size="21" font-weight="700" fill="#F5F8FC" text-anchor="middle" font-family="mono">03</text>
+<text x="745" y="320" font-size="13" font-weight="600" fill="#9FAEC0" letter-spacing="1.2" text-anchor="middle" font-family="mono">RETRIEVE</text>
+<circle cx="979" cy="262" r="34" fill="#101B2D" stroke="#64E6D3" stroke-width="1.9" opacity="1"/>
+<circle cx="979" cy="262" r="24" fill="none" stroke="#64E6D3" stroke-width="1" opacity="0.35"/>
+<text x="979" y="268" font-size="21" font-weight="700" fill="#F5F8FC" text-anchor="middle" font-family="mono">04</text>
+<text x="979" y="320" font-size="13" font-weight="600" fill="#9FAEC0" letter-spacing="1.2" text-anchor="middle" font-family="mono">DEPLOY</text>
+<circle cx="864" cy="194" r="46" fill="#101B2D" stroke="#64E6D3" stroke-width="2" opacity="1"/>
+<path d="M864 171 L887 194 L864 217 L841 194Z" fill="#17283E" stroke="#77B6FF"/>
+<circle cx="864" cy="194" r="7" fill="#64E6D3" opacity="1"/>
+<text x="864" y="174" font-size="11" font-weight="700" fill="#9FAEC0" letter-spacing="1" text-anchor="middle" font-family="mono">SYSTEM</text>
+<path d="M684 91 L697 91 L697 78" fill="none" stroke="#64E6D3" stroke-width="1.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1057 285 L1074 285 L1074 272" fill="none" stroke="#B7A0FF" stroke-width="1.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1148" y="351" font-size="12" font-weight="600" fill="#6F819C" letter-spacing="1.5" text-anchor="end" font-family="mono">BUILD / TEST / ITERATE</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="495" viewBox="0 0 680 495" role="img" aria-label="Mobile illustration for transit">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F7FB"/><stop offset=".54" stop-color="#EAF1F8"/><stop offset="1" stop-color="#F4F7FB"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1768C1"/><stop offset=".5" stop-color="#6841AC"/><stop offset="1" stop-color="#007F84"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#9A5815" stop-opacity=".17"/><stop offset="1" stop-color="#9A5815" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M 33 0 L0 0 0 33" fill="none" stroke="#B8CBDF" stroke-width=".5" opacity=".50"/></pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9A5815" opacity=".16"/></pattern>
+    </defs>
+<rect x="0" y="0" width="680" height="495" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="678" height="493" rx="18" fill="none" stroke="#B8CBDF" stroke-width="1.2"/>
+<rect x="2" y="2" width="676" height="491" rx="17" fill="url(#grid)"/>
+<rect x="22" y="20" width="3" height="18" rx="1" fill="#9A5815"/>
+<path d="M44 30 L644 30" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<path d="M40 464 L640 464" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<rect x="25" y="53" width="630" height="210" rx="10" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="25" y="53" width="5" height="210" rx="2" fill="#9A5815"/>
+<text x="48" y="85" font-size="18" font-weight="700" fill="#9A5815" letter-spacing="1.2" font-family="mono">SYSTEM / 03     •     OPERATIONS RESEARCH</text>
+<text x="48" y="150" font-size="62" font-weight="790" fill="#132135" letter-spacing="-1">ROUTE</text>
+<text x="48" y="213" font-size="57" font-weight="770" fill="#132135" letter-spacing="-1">OPTIMIZATION</text>
+<text x="48" y="242" font-size="18" font-weight="400" fill="#465A73">Solving real-world routing constraints</text>
+<text x="34" y="303" font-size="17" font-weight="700" fill="#9A5815" letter-spacing="0.3" font-family="mono">OR-TOOLS / OSM / DOCKER / AZURE</text>
+<rect x="33" y="322" width="618" height="132" rx="8" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<path d="M65 330 L60 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M120 330 L115 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M190 330 L185 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M263 330 L258 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M344 330 L339 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M428 330 L423 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M509 330 L504 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M588 330 L583 442" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M38 349 L646 345" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M38 384 L646 380" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M38 420 L646 416" stroke="#B8CBDF" stroke-width="1" opacity="0.7" fill="none"/>
+<path d="M63 416 L156 416 L156 357 L311 358 L311 407 L460 405 L460 349 L598 350" fill="none" stroke="#007F84" stroke-width="4" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="63" cy="416" r="13" fill="#F4F7FB" stroke="#1768C1" stroke-width="2" opacity="1"/>
+<circle cx="63" cy="416" r="4" fill="#132135" opacity="1"/>
+<circle cx="311" cy="358" r="13" fill="#F4F7FB" stroke="#9A5815" stroke-width="2" opacity="1"/>
+<circle cx="311" cy="358" r="4" fill="#132135" opacity="1"/>
+<circle cx="460" cy="405" r="13" fill="#F4F7FB" stroke="#6841AC" stroke-width="2" opacity="1"/>
+<circle cx="460" cy="405" r="4" fill="#132135" opacity="1"/>
+<circle cx="598" cy="350" r="13" fill="#F4F7FB" stroke="#007F84" stroke-width="2" opacity="1"/>
+<circle cx="598" cy="350" r="4" fill="#132135" opacity="1"/>
+</svg>

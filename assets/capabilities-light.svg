@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Technical capabilities at the intersection of AI, software and cloud engineering">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F7FB"/><stop offset=".54" stop-color="#EAF1F8"/><stop offset="1" stop-color="#F4F7FB"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1768C1"/><stop offset=".5" stop-color="#6841AC"/><stop offset="1" stop-color="#007F84"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#007F84" stop-opacity=".17"/><stop offset="1" stop-color="#007F84" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M 33 0 L0 0 0 33" fill="none" stroke="#B8CBDF" stroke-width=".5" opacity=".50"/></pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#007F84" opacity=".16"/></pattern>
+    </defs>
+<rect x="0" y="0" width="1200" height="210" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="208" rx="18" fill="none" stroke="#B8CBDF" stroke-width="1.2"/>
+<rect x="2" y="2" width="1196" height="206" rx="17" fill="url(#grid)"/>
+<rect x="22" y="20" width="3" height="18" rx="1" fill="#007F84"/>
+<path d="M44 30 L1164 30" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<path d="M40 179 L1160 179" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<rect x="22" y="53" width="221" height="126" rx="8" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="23" y="53" width="219" height="4" rx="2" fill="#007F84"/>
+<text x="35" y="80" font-size="14" font-weight="750" fill="#007F84" letter-spacing="0.5" font-family="mono">01 / AI / RESEARCH</text>
+<circle cx="40" cy="107" r="3" fill="#007F84" opacity="1"/>
+<text x="53" y="113" font-size="16" font-weight="520" fill="#132135">PyTorch</text>
+<circle cx="40" cy="128" r="3" fill="#007F84" opacity="1"/>
+<text x="53" y="134" font-size="16" font-weight="520" fill="#132135">RL • Vision</text>
+<circle cx="40" cy="149" r="3" fill="#007F84" opacity="1"/>
+<text x="53" y="155" font-size="16" font-weight="520" fill="#132135">RAG • Agents</text>
+<rect x="258" y="53" width="221" height="126" rx="8" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="259" y="53" width="219" height="4" rx="2" fill="#1768C1"/>
+<text x="271" y="80" font-size="14" font-weight="750" fill="#1768C1" letter-spacing="0.5" font-family="mono">02 / APPLICATIONS</text>
+<circle cx="276" cy="107" r="3" fill="#1768C1" opacity="1"/>
+<text x="289" y="113" font-size="16" font-weight="520" fill="#132135">Angular</text>
+<circle cx="276" cy="128" r="3" fill="#1768C1" opacity="1"/>
+<text x="289" y="134" font-size="16" font-weight="520" fill="#132135">FastAPI</text>
+<circle cx="276" cy="149" r="3" fill="#1768C1" opacity="1"/>
+<text x="289" y="155" font-size="16" font-weight="520" fill="#132135">Node / Express</text>
+<rect x="494" y="53" width="221" height="126" rx="8" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="495" y="53" width="219" height="4" rx="2" fill="#6841AC"/>
+<text x="507" y="80" font-size="14" font-weight="750" fill="#6841AC" letter-spacing="0.5" font-family="mono">03 / DATA SYSTEMS</text>
+<circle cx="512" cy="107" r="3" fill="#6841AC" opacity="1"/>
+<text x="525" y="113" font-size="16" font-weight="520" fill="#132135">PostgreSQL</text>
+<circle cx="512" cy="128" r="3" fill="#6841AC" opacity="1"/>
+<text x="525" y="134" font-size="16" font-weight="520" fill="#132135">MongoDB</text>
+<circle cx="512" cy="149" r="3" fill="#6841AC" opacity="1"/>
+<text x="525" y="155" font-size="16" font-weight="520" fill="#132135">Redis / Celery</text>
+<rect x="730" y="53" width="221" height="126" rx="8" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="731" y="53" width="219" height="4" rx="2" fill="#9A5815"/>
+<text x="743" y="80" font-size="14" font-weight="750" fill="#9A5815" letter-spacing="0.5" font-family="mono">04 / DEPLOYMENT</text>
+<circle cx="748" cy="107" r="3" fill="#9A5815" opacity="1"/>
+<text x="761" y="113" font-size="16" font-weight="520" fill="#132135">Docker</text>
+<circle cx="748" cy="128" r="3" fill="#9A5815" opacity="1"/>
+<text x="761" y="134" font-size="16" font-weight="520" fill="#132135">Azure Cloud</text>
+<circle cx="748" cy="149" r="3" fill="#9A5815" opacity="1"/>
+<text x="761" y="155" font-size="16" font-weight="520" fill="#132135">Git / CI</text>
+<rect x="966" y="53" width="221" height="126" rx="8" fill="#E1EAF6" stroke="#B8CBDF" stroke-width="1"/>
+<rect x="967" y="53" width="219" height="4" rx="2" fill="#A83357"/>
+<text x="979" y="80" font-size="14" font-weight="750" fill="#A83357" letter-spacing="0.5" font-family="mono">05 / EXPLORATION</text>
+<circle cx="984" cy="107" r="3" fill="#A83357" opacity="1"/>
+<text x="997" y="113" font-size="16" font-weight="520" fill="#132135">Flutter</text>
+<circle cx="984" cy="128" r="3" fill="#A83357" opacity="1"/>
+<text x="997" y="134" font-size="16" font-weight="520" fill="#132135">RPA / UiPath</text>
+<circle cx="984" cy="149" r="3" fill="#A83357" opacity="1"/>
+<text x="997" y="155" font-size="16" font-weight="520" fill="#132135">IoT / Games</text>
+</svg>

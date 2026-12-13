@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" role="img" aria-label="Section divider">
+<defs><linearGradient id="g"><stop stop-color="#090F1B" stop-opacity="0"/><stop offset=".35" stop-color="#77B6FF" stop-opacity=".45"/><stop offset=".65" stop-color="#B7A0FF" stop-opacity=".55"/><stop offset="1" stop-color="#090F1B" stop-opacity="0"/></linearGradient></defs>
+<path d="M28 14 L1172 14" stroke="url(#g)" stroke-width="1.4" opacity="1" fill="none"/>
+<circle cx="560" cy="14" r="4" fill="#77B6FF" opacity="1"/>
+<path d="M600 6 L608 14 L600 22 L592 14Z" fill="#090F1B" stroke="#B7A0FF"/>
+<circle cx="640" cy="14" r="4" fill="#64E6D3" opacity="1"/>
+</svg>

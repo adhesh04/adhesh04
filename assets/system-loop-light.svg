@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Animated engineering loop — from perception through policy and feedback">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F7FB"/><stop offset=".54" stop-color="#EAF1F8"/><stop offset="1" stop-color="#F4F7FB"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1768C1"/><stop offset=".5" stop-color="#6841AC"/><stop offset="1" stop-color="#007F84"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#007F84" stop-opacity=".17"/><stop offset="1" stop-color="#007F84" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M 33 0 L0 0 0 33" fill="none" stroke="#B8CBDF" stroke-width=".5" opacity=".50"/></pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#007F84" opacity=".16"/></pattern>
+    </defs>
+<rect x="0" y="0" width="1200" height="290" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="288" rx="18" fill="none" stroke="#B8CBDF" stroke-width="1.2"/>
+<rect x="2" y="2" width="1196" height="286" rx="17" fill="url(#grid)"/>
+<rect x="22" y="20" width="3" height="18" rx="1" fill="#007F84"/>
+<path d="M44 30 L1164 30" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<path d="M40 259 L1160 259" stroke="#B8CBDF" stroke-width="1" opacity="0.75" fill="none"/>
+<style>
+ .flow{stroke-dasharray:9 14;animation:travel 8s linear infinite} .pulse{animation:pulse 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center} 
+ @keyframes travel{to{stroke-dashoffset:-230}} @keyframes pulse{0%,100%{opacity:.50}50%{opacity:1}}
+ @media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none!important}}
+ </style>
+<text x="52" y="73" font-size="25" font-weight="750" fill="#132135" letter-spacing="-0.6">ENGINEERING IN MOTION</text>
+<text x="52" y="102" font-size="16" font-weight="400" fill="#465A73">One restrained illustration, deliberately placed after the real work.</text>
+<path d="M120 177 L1064 177" fill="none" stroke="#B8CBDF" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="flow" d="M120 177 L1064 177" stroke="#007F84" stroke-width="3" fill="none"/>
+<circle cx="120" cy="177" r="42" fill="#EAF1F8" stroke="#1768C1" stroke-width="1.6" opacity="1"/>
+<g class="pulse"><circle cx="120" cy="177" r="29" fill="none" stroke="#1768C1" stroke-width="1" opacity="0.5"/></g>
+<text x="120" y="185" font-size="25" font-weight="750" fill="#132135" text-anchor="middle" font-family="mono">01</text>
+<text x="120" y="242" font-size="15" font-weight="700" fill="#1768C1" letter-spacing="1" text-anchor="middle" font-family="mono">PERCEIVE</text>
+<text x="120" y="262" font-size="12" font-weight="450" fill="#465A73" text-anchor="middle">capture signals</text>
+<circle cx="356" cy="177" r="42" fill="#EAF1F8" stroke="#6841AC" stroke-width="1.6" opacity="1"/>
+<g class="pulse"><circle cx="356" cy="177" r="29" fill="none" stroke="#6841AC" stroke-width="1" opacity="0.5"/></g>
+<text x="356" y="185" font-size="25" font-weight="750" fill="#132135" text-anchor="middle" font-family="mono">02</text>
+<text x="356" y="242" font-size="15" font-weight="700" fill="#6841AC" letter-spacing="1" text-anchor="middle" font-family="mono">UNDERSTAND</text>
+<text x="356" y="262" font-size="12" font-weight="450" fill="#465A73" text-anchor="middle">state + context</text>
+<circle cx="592" cy="177" r="42" fill="#EAF1F8" stroke="#9A5815" stroke-width="1.6" opacity="1"/>
+<g class="pulse"><circle cx="592" cy="177" r="29" fill="none" stroke="#9A5815" stroke-width="1" opacity="0.5"/></g>
+<text x="592" y="185" font-size="25" font-weight="750" fill="#132135" text-anchor="middle" font-family="mono">03</text>
+<text x="592" y="242" font-size="15" font-weight="700" fill="#9A5815" letter-spacing="1" text-anchor="middle" font-family="mono">DECIDE</text>
+<text x="592" y="262" font-size="12" font-weight="450" fill="#465A73" text-anchor="middle">policy / agents</text>
+<circle cx="828" cy="177" r="42" fill="#EAF1F8" stroke="#007F84" stroke-width="1.6" opacity="1"/>
+<g class="pulse"><circle cx="828" cy="177" r="29" fill="none" stroke="#007F84" stroke-width="1" opacity="0.5"/></g>
+<text x="828" y="185" font-size="25" font-weight="750" fill="#132135" text-anchor="middle" font-family="mono">04</text>
+<text x="828" y="242" font-size="15" font-weight="700" fill="#007F84" letter-spacing="1" text-anchor="middle" font-family="mono">EXECUTE</text>
+<text x="828" y="262" font-size="12" font-weight="450" fill="#465A73" text-anchor="middle">API / workflows</text>
+<circle cx="1064" cy="177" r="42" fill="#EAF1F8" stroke="#1768C1" stroke-width="1.6" opacity="1"/>
+<g class="pulse"><circle cx="1064" cy="177" r="29" fill="none" stroke="#1768C1" stroke-width="1" opacity="0.5"/></g>
+<text x="1064" y="185" font-size="25" font-weight="750" fill="#132135" text-anchor="middle" font-family="mono">05</text>
+<text x="1064" y="242" font-size="15" font-weight="700" fill="#1768C1" letter-spacing="1" text-anchor="middle" font-family="mono">LEARN</text>
+<text x="1064" y="262" font-size="12" font-weight="450" fill="#465A73" text-anchor="middle">feedback loop</text>
+<path d="M1064 126 Q1038 117 994 117 L194 117 Q121 117 120 131" fill="none" stroke="#B8CBDF" stroke-width="1.4" opacity="1" stroke-dasharray="5 7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1117" y="110" font-size="12" font-weight="650" fill="#657894" letter-spacing="1" text-anchor="end" font-family="mono">MEASURE / ITERATE</text>
+</svg>
