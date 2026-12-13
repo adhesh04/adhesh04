@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="783" viewBox="0 0 640 783" role="img" aria-labelledby="title desc">
+<title id="title">EmoFocus AI five-step adaptive feedback loop</title>
+<desc id="desc">Mobile layout: perceive, estimate, select, intervene, learn, with a feedback path to the policy.</desc>
+<style>
+.travel{animation:signal 4.5s linear infinite;}.feedback-travel{animation:signal 9s linear infinite reverse;}
+@keyframes signal{to{stroke-dashoffset:-95;}}
+@media (prefers-reduced-motion:reduce){.travel,.feedback-travel{animation:none!important;}}
+</style>
+<rect width="640" height="783" rx="13" fill="#0D141E"/>
+<path d="M0 58 H640" stroke="#334255"/>
+<text x="24" y="37" font-family="monospace" font-size="19" font-weight="700" letter-spacing="1" fill="#80ADFA">SYSTEM STUDY / EMOFOCUS</text>
+<text x="24" y="78" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#F3F6FC">A decision is a system, not a guess.</text>
+<g>
+   <rect x="24" y="100" width="552" height="105" rx="10" fill="#121D2A" stroke="#334255"/>
+   <path d="M42 100 H125" stroke="#80ADFA" stroke-width="3"/>
+   <text x="48" y="138" font-family="monospace" font-size="21" font-weight="700" fill="#80ADFA">01 /</text>
+   <text x="116" y="139" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#F3F6FC">PERCEIVE</text>
+   <text x="48" y="166" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#9BAABE">Vision + behavior</text>
+   <text x="48" y="191" font-family="monospace" font-size="16" fill="#64748B">MediaPipe / events</text>
+  </g><path d="M294 205 V224" stroke="#334255" stroke-width="2.3"/>
+   <path d="M294 206 V222" class="travel" stroke="#80ADFA" stroke-width="2.6" stroke-dasharray="5 13"/>
+   <path d="M289 219 L294 224 L299 219" stroke="#9BAABE" stroke-width="1.5" fill="none"/><g>
+   <rect x="24" y="224" width="552" height="105" rx="10" fill="#121D2A" stroke="#334255"/>
+   <path d="M42 224 H125" stroke="#80ADFA" stroke-width="3"/>
+   <text x="48" y="262" font-family="monospace" font-size="21" font-weight="700" fill="#80ADFA">02 /</text>
+   <text x="116" y="263" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#F3F6FC">ESTIMATE</text>
+   <text x="48" y="290" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#9BAABE">Attention state</text>
+   <text x="48" y="315" font-family="monospace" font-size="16" fill="#64748B">Multimodal signals</text>
+  </g><path d="M294 329 V348" stroke="#334255" stroke-width="2.3"/>
+   <path d="M294 330 V346" class="travel" stroke="#80ADFA" stroke-width="2.6" stroke-dasharray="5 13"/>
+   <path d="M289 343 L294 348 L299 343" stroke="#9BAABE" stroke-width="1.5" fill="none"/><g>
+   <rect x="24" y="348" width="552" height="105" rx="10" fill="#121D2A" stroke="#334255"/>
+   <path d="M42 348 H125" stroke="#80ADFA" stroke-width="3"/>
+   <text x="48" y="386" font-family="monospace" font-size="21" font-weight="700" fill="#80ADFA">03 /</text>
+   <text x="116" y="387" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#F3F6FC">SELECT</text>
+   <text x="48" y="414" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#9BAABE">Contextual policy</text>
+   <text x="48" y="439" font-family="monospace" font-size="16" fill="#64748B">Bandit / REINFORCE</text>
+  </g><path d="M294 453 V472" stroke="#334255" stroke-width="2.3"/>
+   <path d="M294 454 V470" class="travel" stroke="#80ADFA" stroke-width="2.6" stroke-dasharray="5 13"/>
+   <path d="M289 467 L294 472 L299 467" stroke="#9BAABE" stroke-width="1.5" fill="none"/><g>
+   <rect x="24" y="472" width="552" height="105" rx="10" fill="#121D2A" stroke="#334255"/>
+   <path d="M42 472 H125" stroke="#80ADFA" stroke-width="3"/>
+   <text x="48" y="510" font-family="monospace" font-size="21" font-weight="700" fill="#80ADFA">04 /</text>
+   <text x="116" y="511" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#F3F6FC">INTERVENE</text>
+   <text x="48" y="538" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#9BAABE">Adaptive action</text>
+   <text x="48" y="563" font-family="monospace" font-size="16" fill="#64748B">Focus micro-support</text>
+  </g><path d="M294 577 V596" stroke="#334255" stroke-width="2.3"/>
+   <path d="M294 578 V594" class="travel" stroke="#80ADFA" stroke-width="2.6" stroke-dasharray="5 13"/>
+   <path d="M289 591 L294 596 L299 591" stroke="#9BAABE" stroke-width="1.5" fill="none"/><g>
+   <rect x="24" y="596" width="552" height="105" rx="10" fill="#121D2A" stroke="#334255"/>
+   <path d="M42 596 H125" stroke="#78D4BA" stroke-width="3"/>
+   <text x="48" y="634" font-family="monospace" font-size="21" font-weight="700" fill="#78D4BA">05 /</text>
+   <text x="116" y="635" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#F3F6FC">LEARN</text>
+   <text x="48" y="662" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#9BAABE">Recovery feedback</text>
+   <text x="48" y="687" font-family="monospace" font-size="16" fill="#64748B">Reward / adaptation</text>
+  </g>
+<path d="M576 648 H605 Q616 648 616 634 V385 Q616 370 601 370 H577" fill="none" stroke="#334255" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M576 648 H605 Q616 648 616 634 V385 Q616 370 601 370 H577" fill="none" stroke="#78D4BA" stroke-width="2" stroke-dasharray="5 16" class="feedback-travel"/>
+<path d="M584 365 L577 370 L584 375" fill="none" stroke="#78D4BA" stroke-width="2"/>
+<text x="25" y="747" font-family="monospace" font-size="17" fill="#78D4BA">OUTCOME → NEXT DECISION</text>
+<text x="25" y="769" font-family="monospace" font-size="12" fill="#64748B">CONCEPTUAL SCHEMATIC / NOT LIVE TELEMETRY</text>
+<rect x=".5" y=".5" width="639" height="782" rx="13" fill="none" stroke="#334255"/>
+</svg>
