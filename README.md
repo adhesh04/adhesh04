@@ -388,4 +388,4 @@ Rajalakshmi Engineering College, Chennai · `Jan 2022 – May 2026`
   </picture>
 </p>
 
-<p align="center"><sub>Hand-crafted SVGs · no JavaScript · every project and experience section remains readable when images are disabled</sub></p>
+<!-- <p align="center"><sub>Hand-crafted SVGs · no JavaScript · every project and experience section remains readable when images are disabled</sub></p> -->
